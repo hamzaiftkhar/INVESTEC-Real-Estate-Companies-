@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #FAF8F5;
+    --surface: #FFFFFF;
+    --navy: #1B2A3B;
+    --gold: #C9A96E;
+    --text: #2C2C2C;
+    --muted: #7A7A7A;
+    --border: #E8E3DC;
+  }
+
+  body {
+    @apply bg-bg text-text font-sans antialiased overflow-x-hidden;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom hero gradient mesh via layered radial gradients */
+.hero-gradient {
+  background-color: var(--navy);
+  background-image: 
+    radial-gradient(at 0% 0%, hsla(212,38%,25%,1) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, hsla(40,46%,60%,0.2) 0px, transparent 50%),
+    radial-gradient(at 50% 50%, hsla(213,38%,15%,1) 0px, transparent 50%);
+  background-attachment: fixed;
+}
